@@ -1,13 +1,14 @@
 {
   "expo": {
-    "name": "Tinder_Clone",
+    "name": "Linkup",
     "slug": "Tinder_Clone",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.Tinder-Clone"
     },
     "android": {
       "adaptiveIcon": {
@@ -20,6 +21,15 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-image",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Linkup needs access to your photos so you can add pictures to your profile."
+        }
+      ]
+    ]
   }
 }
